@@ -1,0 +1,101 @@
+body{
+font-family:"Times New Roman";
+color:blueviolet;
+text-align:center;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(
+    to right,
+    rgb(211, 219, 218),
+    rgb(0, 225, 94)
+);
+}
+.logincontrain{
+text-align:center;
+background:white;
+border-radius:20px;
+padding:20px;
+box-shadow:0 0 10px rgba(225,10,20);
+}
+input{
+width:320px;
+height:40px;
+border-radius:20px;
+margin:10px;
+padding-left:10px;
+color:blueviolet;
+font-weight:bold;
+font-size:18px;
+font-family:"Times New Roman";
+}
+.login{
+color:blue;
+font-size:30px;
+font-weight:bold;
+margin:10px;
+}
+button{
+    width:320px;
+    height:40px;
+    border:none;
+    border-radius:20px;
+    background-color:blueviolet;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    margin:10px;
+}
+button:hover{
+    background-color:brown
+}
+
+.forgetpassword{
+    color:blueviolet;
+    font-size:18px;
+    font-weight:bold;
+    margin:10px;
+    cursor:pointer;
+}
+.forgetpassword:hover{
+    color:royalblue;
+}
+
+.homecontainer{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.homecontainer h1{
+    color:blue;
+}
+
+.homecontainer p{
+    font-size:20px;
+    color:black;
+}
+
+.homecontainer button{
+    width:200px;
+}
+.hello{
+    color:blueviolet;
+    font-size:20px;
+    font-weight:bold;
+    margin:10px;
+}
+.wave{
+    display:inline-block;
+    animation:wave 1s infinite;
+}
+@keyframes wave{
+    0%{transform:rotate(0deg);}
+    25%{transform:rotate(25deg);}
+    30%{transform:rotate(-30deg);}
+    100%{transform:rotate(30deg);}
+}
+
